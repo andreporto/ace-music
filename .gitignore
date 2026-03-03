@@ -1,0 +1,15 @@
+.env
+output/
+voice_samples/*.wav
+voice_samples/*.flac
+references/**/*.flac
+references/**/*.wav
+references/**/*.mp3
+!references/_default/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
+.ruff_cache/
+.pytest_cache/

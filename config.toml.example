@@ -1,0 +1,25 @@
+[server]
+acestep_dir = "/path/to/ACE-Step-1.5"
+port = 8001
+host = "127.0.0.1"
+api_key = "local-dev-key"
+lm_model = "acestep-5Hz-lm-4B"
+
+[workflow]
+default_variations = 3
+audio_format = "flac"
+
+[mastering]
+vocal_boost_db = 2.0
+format = "pcm24"
+
+[paths]
+references = "./references"
+output = "./output"
+voice_samples = "./voice_samples"
+
+[performance]
+lm_batch_chunk_size = 256
+generation_timeout = 600
+server_startup_timeout = 120
+polling_interval = 2.0
