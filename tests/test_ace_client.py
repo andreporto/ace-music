@@ -1,14 +1,11 @@
 """Tests for ACE-Step API client."""
 
-import json
-from pathlib import Path
 from unittest.mock import AsyncMock, patch
 
 import httpx
 import pytest
 
 from workflow_ace_step.ace_client import ACEClient
-from workflow_ace_step.models import ServerStatus
 
 
 @pytest.fixture

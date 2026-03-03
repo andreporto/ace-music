@@ -1,12 +1,9 @@
 """Tests for the ACE-Step server manager."""
 
-import asyncio
-from pathlib import Path
 from unittest.mock import AsyncMock, MagicMock, patch
 
 import pytest
 
-from workflow_ace_step.models import ServerStatus
 from workflow_ace_step.server_manager import ServerManager
 
 

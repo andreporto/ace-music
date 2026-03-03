@@ -1,6 +1,5 @@
 """Tests for the prompt builder module."""
 
-from pathlib import Path
 
 import pytest
 

@@ -2,7 +2,6 @@
 
 from pathlib import Path
 
-import pytest
 
 from workflow_ace_step.config import WorkflowConfig
 

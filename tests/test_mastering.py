@@ -1,7 +1,6 @@
 """Tests for the mastering pipeline."""
 
-from pathlib import Path
-from unittest.mock import MagicMock, patch
+from unittest.mock import patch
 
 import numpy as np
 import pytest
@@ -61,7 +60,7 @@ class TestMasteringPipeline:
 
         output = tmp_path / "master.flac"
         with patch("workflow_ace_step.mastering.mg") as mock_mg:
-            result = pipeline.master(
+            pipeline.master(
                 target_path=target_flac,
                 genre="pop",
                 reference_override=ref_override,
